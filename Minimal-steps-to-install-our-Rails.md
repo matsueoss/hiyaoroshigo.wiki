@@ -5,6 +5,11 @@
  * with EPEL
  * without SCL (becauseof a conflict on nodejs)
 
+# Chosen versions
+
+* Ruby 2.3.1
+* Rails 5.0.0.1
+
 # Steps
 ## for root
 
