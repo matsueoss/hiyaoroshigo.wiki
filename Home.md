@@ -7,4 +7,4 @@
 
 ## 設計資料
 
-* [機能一覧](https://docs.google.com/spreadsheets/d/1Gun-jZGQkdGn6KJSiQCouIq4YpCkJEKAvZe-dxvTZoA/edit?usp=sharing)
+* [フィーチャリスト](https://docs.google.com/spreadsheets/d/1Gun-jZGQkdGn6KJSiQCouIq4YpCkJEKAvZe-dxvTZoA/edit?usp=sharing)
