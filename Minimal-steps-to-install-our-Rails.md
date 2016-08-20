@@ -40,3 +40,4 @@
 * sqlite-devel is required on 'bundle install' in 'gem install rails'
 * nodejs is required on 'rails server'
 * other devel rpms are required on 'rbenv install'
+* no error occurs around ffi without libffi-devel
