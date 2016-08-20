@@ -8,7 +8,7 @@
 
 ## TODO
 
-- [ ] 参加申し込みサービスPeatixtとアカウト連携についてまじめに考える
+- [x] 参加申し込みサービスPeatixとアカウト連携についてまじめに考える
 - [ ] （前）井上社長からサブドメインをもらう
 - [x] （前）空のRailsAPPをつくってプッシュ
 - [ ] （奥）フィーチャリスト（ https://github.com/matsueoss/hiyaoroshigo/wiki ）をもうちょっと練る
