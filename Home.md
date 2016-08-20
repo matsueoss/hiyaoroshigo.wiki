@@ -9,3 +9,4 @@
 
 * [フィーチャリスト](https://docs.google.com/spreadsheets/d/1Gun-jZGQkdGn6KJSiQCouIq4YpCkJEKAvZe-dxvTZoA/edit?usp=sharing)
 * [DB構造](wiki/DB-Structure)
+* [Facebook連携関係](https://github.com/matsueoss/hiyaoroshigo/wiki/Facebook%E9%80%A3%E6%90%BA%E9%96%A2%E4%BF%82)
