@@ -8,3 +8,4 @@
 ## 設計資料
 
 * [フィーチャリスト](https://docs.google.com/spreadsheets/d/1Gun-jZGQkdGn6KJSiQCouIq4YpCkJEKAvZe-dxvTZoA/edit?usp=sharing)
+* [DB構造](wiki/DB-Structure)
