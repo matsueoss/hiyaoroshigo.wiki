@@ -6,4 +6,4 @@
 
 ## 事前準備
 
-* [Rails環境構築手順](wiki/Minimal-steps-to-install-our-Rails)
+* [Rails環境構築手順](Minimal-steps-to-install-our-Rails)
