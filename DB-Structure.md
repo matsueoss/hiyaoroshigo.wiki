@@ -2,48 +2,50 @@
   * 人 drinkers
   * 店 restaurants
   * 蔵元 breweries
-  * 酒 sake(s)
+  * 酒 sakes
   * フェスティバル festivals ←「松江トランキーロ2016秋」と「2017春」を表現するためのテーブル
-  * 酒出品 menu_items
+  * 酒出品 sake_menu_items
   * イベント「人が店で酒を飲んだ」  drinkings
   * イベント「人が店で酒に投票した」 votes
 
-* 人テーブル
- * 氏名
- * トランキーロ名
+* 人テーブル drinkers
+ * 氏名 full_name
+ * トランキーロ名 tranquillo_name
 
-* 店テーブル
- * 名前
- * GPS lat / lon
+* 店テーブル restaurants
+ * 名前 name
+ * 緯度 latitude
+ * 経度 longitude
 
-* 蔵元テーブル
- * 名前
+* 蔵元テーブル breweries
+ * 名前 name
 
-* 酒テーブル
- * 名前
- * 蔵元id
+* 酒テーブル sakes
+ * 名前 name
+ * 蔵元id brewery_id
 
-* 酒加温テーブル
- * 冷，室温，ぬる燗，上燗，とびきり燗
+* 酒加温テーブル sake_temperatures
+ * 名前 name (冷，室温，ぬる燗，上燗，とびきり燗)
 
-* フェスティバルテーブル
- * 名前
- * 開始時刻
- * 終了時刻
+* フェスティバルテーブル festivals
+ * 名前 name
+ * 開始時刻 start_at
+ * 終了時刻 end_at
 
-* 酒出品テーブル
- * フェスティバルid
- * 酒id
+* 酒出品テーブル sake_menu_items
+ * フェスティバルid festival_id
+ * 店id restaurant_id
+ * 酒id sake_id
 
-* イベント「人が店で酒を飲んだ」
- * タイムスタンプ
- * フェスティバルid
- * 人id
- * 店id
- * 酒出品id
- * 酒加温id
+* イベント「人が店で酒を飲んだ」 drinkings
+ * タイムスタンプ created_at
+ * フェスティバルid festival_id
+ * 人id drinker_id
+ * 店id restaurant_id
+ * 酒id sake_id
+ * 酒加温id sake_temperature_id
 
-* イベント「人が店で酒に投票した」
- * タイムスタンプ
- * 「人が店で酒を飲んだ」id
- * 点数
+* イベント「人が店で酒に投票した」 votes
+ * タイムスタンプ created_at
+ * 「人が店で酒を飲んだ」id drinking_id
+ * 点数 score (1〜5)
