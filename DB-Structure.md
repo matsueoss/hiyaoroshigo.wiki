@@ -3,8 +3,7 @@
   * 店 restaurants
   * 蔵元 breweries
   * 酒 sake(s)
-  * フェスティバル festivals
-      *　←「松江トランキーロ2016秋」と「2017春」を表現するためのテーブル
+  * フェスティバル festivals ←「松江トランキーロ2016秋」と「2017春」を表現するためのテーブル
   * 酒出品 menu_items
   * イベント「人が店で酒を飲んだ」  drinkings
   * イベント「人が店で酒に投票した」 votes
