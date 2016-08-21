@@ -9,8 +9,8 @@
   * イベント「人が店で酒に投票した」 votes
 
 * 人テーブル drinkers
+ * トランキーロ名 name
  * 氏名 full_name
- * トランキーロ名 tranquillo_name
 
 * 店テーブル restaurants
  * 名前 name
