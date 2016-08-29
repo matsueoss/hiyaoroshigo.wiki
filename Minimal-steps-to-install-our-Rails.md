@@ -13,9 +13,10 @@
 # Steps
 ## for root
 
-    # yum install gcc openssl-devel readline-devel zlib-devel 
-    # yum install sqlite-devel 
+    # yum install gcc openssl-devel readline-devel zlib-devel
+    # yum install sqlite-devel
     # yum install nodejs
+    # yum install gcc ImageMagick-devel
 
 ## for each users
 
@@ -41,3 +42,20 @@
 * nodejs is required on 'rails server'
 * other devel rpms are required on 'rbenv install'
 * no error occurs around ffi without libffi-devel
+* ImageMagick-devel may be used in later stage of this project
+
+# to create user
+
+operate by root
+
+## template
+
+    # groupadd -g 1001 <username>
+    # useradd -u 1001 -g <username> -m <username>
+    # passwd <username>
+
+## sample for linda 
+
+    # groupadd -g 1001 linda
+    # useradd -u 1001 -g linda -m linda
+    # passwd linda
