@@ -5,6 +5,11 @@
 * [2016/08/20 プレハッカソン](wiki/Hackathon20160820)
 * [2016/09/10-11 本ハッカソン](wiki/Hackathon20160910)
 
+## 開発環境
+
+* [Rails開発環境のセットアップ](wiki/Minimal-steps-to-install-our-Rails)
+* [エディタの設定](wiki/EditorConfiguration)
+
 ## 設計資料
 
 * [フィーチャリスト](https://docs.google.com/spreadsheets/d/1Gun-jZGQkdGn6KJSiQCouIq4YpCkJEKAvZe-dxvTZoA/edit?usp=sharing)
