@@ -1,5 +1,6 @@
 ```
-01_サインアップ                    /drinkers/sign_in -> POST /drinkers/sign_in
+01_サインアップ                    /drinkers/sign_up -> POST /drinkers
+01_サインアップ（以前にログインしたことある方は） -> POST /drinkers/sign_in
 01_サインアップ_利用規約            /terms
 11_吞む                          /restaurants/:id/sakes
 11_吞む_投票                     /drinkings/new -> POST /drinkings
