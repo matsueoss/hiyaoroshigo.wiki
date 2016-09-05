@@ -9,6 +9,7 @@
 
 * [Rails開発環境のセットアップ](wiki/Minimal-steps-to-install-our-Rails)
 * [エディタの設定](wiki/EditorConfiguration)
+* [Vimの設定](wiki/他のメンバーたちを困らせないためのvimrc)
 
 ## 設計資料
 
