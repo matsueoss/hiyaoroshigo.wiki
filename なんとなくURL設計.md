@@ -1,3 +1,5 @@
+config/routes.rbに以下の設定を記述しているので、`rails g controller`実行時に`--skip-routes`を指定すること。
+
 ```
 01_サインアップ                    /drinkers/sign_up -> POST /drinkers
 01_サインアップ（以前にログインしたことある方は） -> POST /drinkers/sign_in
