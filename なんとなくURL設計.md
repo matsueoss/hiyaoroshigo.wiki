@@ -12,7 +12,7 @@ config/routes.rbに以下の設定を記述しているので、`rails g control
 21_吞む_イベント終了後_優勝賞品発表  /thewinner
 12_酒レベル                       /drinkings
 13_イベント情報                    /festivals/:id
-14_プロフィル                      /drinker/edit -> PATCH /drinker
+14_プロフィル                      /drinkers/edit -> PATCH /drinker （deviseのviewをカスタマイズ）
 14_プロフィル_利用規約              /terms
 ```
 
