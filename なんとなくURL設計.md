@@ -5,12 +5,12 @@
 11_吞む                          /restaurants/:id/sakes
 11_吞む_投票                     /drinkings/new -> POST /drinkings
 11_吞む_投票取り消し               DELETE /drinkings/:id
-11_吞む_チェックイン                /restaurants -> POST /restaurants/:id/checkin
+11_吞む_チェックイン                /restaurants -> POST /restaurants/:id/checkins
 21_吞む_イベント終了後              /itstoolate
 21_吞む_イベント終了後_優勝賞品発表  /thewinner
 12_酒レベル                       /drinkings
 13_イベント情報                    /festivals/:id
-14_プロフィル                      /drinkers/edit -> PATCH /drinkers
+14_プロフィル                      /drinker/edit -> PATCH /drinker
 14_プロフィル_利用規約              /terms
 ```
 
