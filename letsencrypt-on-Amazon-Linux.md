@@ -1,0 +1,3 @@
+- 一般ユーザーの home にインストール（git clone）した
+- 一般ユーザーで certbot-auto certonly --webroot して成功した
+- python が古い問題は発生せず
