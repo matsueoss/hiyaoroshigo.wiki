@@ -13,7 +13,7 @@
 # Steps
 ## for root
 
-    # yum install gcc openssl-devel readline-devel zlib-devel
+    # yum install git gcc openssl-devel readline-devel zlib-devel
     # yum install sqlite-devel
     # yum install nodejs
 
